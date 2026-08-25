@@ -9,4 +9,3 @@ defmodule Exercicio01 do
         IO.puts("A metade é #{var.(x)}")
     end
 end
-

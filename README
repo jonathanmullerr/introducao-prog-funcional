@@ -1,0 +1,4 @@
+Rodar: `iex exercicio-01.ex`
+Depois teste no terminal:
+`Exercicio01.dobro(10)`
+`Exercicio01.metade(10)`
